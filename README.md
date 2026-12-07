@@ -27,7 +27,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://gusxdev.pages.dev/proyectos/nextcut/"><img src="assets/project-nextcut.svg" alt="NextCut: virtual queue for walk-in barbershops. Customers join from their phone and the barber manages the line from theirs. Own product, in development." width="32.6%" /></a>
-  <a href="https://gusxdev.pages.dev/proyectos/encaja/"><img src="assets/project-encaja.svg" alt="Encaja: guides auto parts sellers through the questions that pin down the exact part a customer needs. Prototype with sample data." width="32.6%" /></a>
-  <a href="https://gusxdev.pages.dev/proyectos/jet-agent/"><img src="assets/project-agents.svg" alt="AI content agents: a multi-agent system that splits research, scripting and review for my content, plus keyword-based auto-replies on Instagram. In use on my own account." width="32.6%" /></a>
+  <a href="https://gusxdev.pages.dev/proyectos/nextcut/"><img src="assets/project-nextcut.svg" alt="NextCut: virtual queue for walk-in barbershops. Customers join from their phone and the barber manages the line from theirs. Own product, in development. React, TypeScript, Tailwind, Cloudflare." width="49%" /></a>
+  <a href="https://github.com/gustavoapz07/jet-agent"><img src="assets/project-jet-agent.svg" alt="JET Agent: when someone comments or messages a post's keyword, it replies in public and sends what was promised by DM, with a panel to run it without touching code. Open source, in use on my account. TypeScript, Cloudflare." width="49%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://gusxdev.pages.dev/proyectos/doit/"><img src="assets/project-doit.svg" alt="Do It Learning Center: enrollment, attendance, grades and each student's history in one system, with separate access for administration and teachers. Delivered in 2025. PHP, MySQL, JavaScript." width="49%" /></a>
+  <img src="assets/project-agents.svg" alt="AI content agents: a multi-agent system built with Claude Code that splits research, scripting, design and review for my content. Eleven agents, from investigador to revisor. Claude Code, Python." width="49%" />
 </p>
