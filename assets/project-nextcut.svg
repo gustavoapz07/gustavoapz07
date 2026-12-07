@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="NextCut: Virtual queue for walk-in barbershops: customers join from their phone and the barber manages the line from theirs. Stack: React · TypeScript · Tailwind · Cloudflare">
+<defs>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<clipPath id="clip"><rect width="400" height="300" rx="24"/></clipPath>
+<style>
+text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, "SF Mono", "Cascadia Code", Consolas, Menlo, monospace; }
+.cap { font-size: 15px; font-weight: 600; letter-spacing: 5px; fill: #FFFFFF; fill-opacity: .55; }
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.glow { animation: drift 14s ease-in-out infinite alternate; }
+.glow2 { animation: drift2 18s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translate(0,0); } to { transform: translate(60px,30px); } }
+@keyframes drift2 { from { transform: translate(0,0); } to { transform: translate(-70px,-20px); } }
+
+</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="400" height="300" fill="#0B0C10"/><circle class="glow" cx="360" cy="20" r="150" fill="#0066CC" fill-opacity="0.45" filter="url(#blur)"/></g><rect x=".75" y=".75" width="398.5" height="298.5" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity=".10" stroke-width="1.5"/><text x="32" y="52" class="cap" font-size="13">PROJECT</text><text x="364" y="54" text-anchor="end" font-size="22" fill="#FFFFFF" fill-opacity=".6">↗</text><text x="32" y="100" font-size="30" font-weight="700" fill="#FFFFFF">NextCut</text><text x="32" y="140" font-size="16.5" fill="#FFFFFF" fill-opacity=".65">Virtual queue for walk-in barbershops:</text><text x="32" y="165" font-size="16.5" fill="#FFFFFF" fill-opacity=".65">customers join from their phone and</text><text x="32" y="190" font-size="16.5" fill="#FFFFFF" fill-opacity=".65">the barber manages the line from</text><text x="32" y="215" font-size="16.5" fill="#FFFFFF" fill-opacity=".65">theirs.</text><line x1="32" y1="252" x2="368" y2="252" stroke="#FFFFFF" stroke-opacity=".1"/><text x="32" y="278" class="mono" font-size="13" fill="#FFA940">React · TypeScript · Tailwind · Cloudflare</text>
+</svg>
