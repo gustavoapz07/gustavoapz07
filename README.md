@@ -1,12 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090A,60:0066CC,100:3B8EEA&text=Gustavo%20P%C3%A9rez&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer&descAlignY=60&descSize=20&animation=fadeIn" alt="Gustavo Pérez · Full-Stack & AI Engineer" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://gusxdev.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=0066CC&center=true&vCenter=true&width=560&lines=I+build+web+apps+and+AI+agent+systems;Multi-agent+pipelines+with+Claude+Code;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Cloudflare;Real+projects+in+Honduras" alt="Typing intro" />
-  </a>
+  <img src="assets/header.svg" alt="Gustavo Pérez · Full-Stack & AI Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -87,5 +81,5 @@ Junior roles in **software engineering**, **AI engineering** and **full-stack de
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:3B8EEA,40:0066CC,100:09090A" alt="" width="100%" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>
