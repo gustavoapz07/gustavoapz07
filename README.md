@@ -14,11 +14,11 @@
 </picture>
 
 <p align="center">
-  <img src="assets/focus.svg" alt="AI Engineering: multi-agent pipelines built with Claude Code, where separate agents handle research, writing and review. Keyword-triggered messaging automations for Instagram. Python for scripting and integrations. Full-Stack Web: React, Next.js and TypeScript, with authentication, role-based access control and deployments on Cloudflare. Software Engineering: Java and object-oriented programming, and requirements gathering with the people who will use the system." width="100%" />
+  <img src="assets/focus.svg" alt="AI Engineering: multi-agent pipelines built with Claude Code, where separate agents handle research, writing and review. Keyword-triggered messaging automations for Instagram. Python for scripting and integrations. Full-Stack Web: React, Next.js and TypeScript on the front end, MySQL and PostgreSQL databases, authentication, role-based access control and deployments on Cloudflare. Software Engineering: Java and object-oriented programming, and requirements gathering with the people who will use the system." width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Works with: Java, Python, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, Cloudflare, Claude Code" width="100%" />
+  <img src="assets/stack.svg" alt="Works with: Java, Python, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, MySQL, PostgreSQL, Cloudflare, Claude Code" width="100%" />
 </p>
 
 <picture>
